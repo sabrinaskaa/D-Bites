@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="D'Bites" />
+    <title>D'Bites</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header (minimal) -->
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#home" aria-label="D'Bites">
+          <!-- <span class="logo__dot" aria-hidden="true"></span> -->
+          <img src="images/logo.png" class="logo__dot" alt="" />
+          <span class="logo__text">
+            <span class="logo__name">D'Bites</span>
+            <span class="logo__sub">Dessert Bites</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navigasi">
+          <a href="#menu">Menu</a>
+          <a href="#preorder" class="nav__cta">Pre-order</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main id="home" class="hero">
+      <div class="container hero__grid">
+        <section class="hero__copy">
+          <div class="badge">Pre-Order D'Bitesmu sekarang!</div>
+          <h1>
+            Dessert bites yang kecil, tapi <span class="accent">niat</span>.
+          </h1>
+          <p>
+            D’Bites bikin dessert ukuran bites yang rapi, enak, dan cocok buat
+            gift, meeting snack, atau self-reward. Simple, tapi kelihatan
+            premium.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#preorder"
+              >Pre-order via WhatsApp</a
+            >
+            <a class="btn btn--ghost" href="#menu">Lihat menu</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Menu -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Menu</h2>
+        </div>
+
+        <div class="menu">
+          <article class="item">
+            <div class="item__left">
+              <h3>Choco Brownie Bites</h3>
+              <p>Lumer + crunchy topping.</p>
+            </div>
+            <div class="item__right">
+              <div class="price">Rp 20.000</div>
+              <button
+                class="btn btn--ghost btn--sm"
+                data-order="Choco Brownie Bites"
+              >
+                Pesan
+              </button>
+            </div>
+          </article>
+
+          <article class="item">
+            <div class="item__left">
+              <h3>Choco Cookie Bites</h3>
+              <p>Crunchy dan nggak eneg.</p>
+            </div>
+            <div class="item__right">
+              <div class="price">Rp 20.000</div>
+              <button
+                class="btn btn--ghost btn--sm"
+                data-order="Choco Cookie Bites"
+              >
+                Pesan
+              </button>
+            </div>
+          </article>
+
+          <article class="item">
+            <div class="item__left">
+              <h3>Strawberry Mochi Bites</h3>
+              <p>Mochi lembut dan strawberry segar.</p>
+            </div>
+            <div class="item__right">
+              <div class="price">Rp 15.000</div>
+              <button
+                class="btn btn--ghost btn--sm"
+                data-order="Strawberry Mochi Bites"
+              >
+                Pesan
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preorder -->
+    <section id="preorder" class="section section--tint">
+      <div class="container">
+        <div class="section__head">
+          <h2>Pre-order</h2>
+        </div>
+
+        <div class="preorder">
+          <form id="preorderForm" class="form" autocomplete="on">
+            <div class="row">
+              <label>
+                Nama
+                <input
+                  name="name"
+                  type="text"
+                  placeholder="Nama kamu"
+                  required
+                />
+              </label>
+              <label>
+                No. HP
+                <input
+                  name="phone"
+                  type="tel"
+                  placeholder="08xxxxxxxxxx"
+                  required
+                />
+              </label>
+            </div>
+
+            <div class="row">
+              <label>
+                Menu
+                <input
+                  id="itemField"
+                  name="item"
+                  type="text"
+                  placeholder="Contoh: Choco Lava Bites"
+                  required
+                />
+              </label>
+              <label>
+                Jumlah (bucket)
+                <input name="qty" type="number" min="1" value="1" required />
+              </label>
+            </div>
+
+            <div class="row">
+              <label>
+                Tanggal
+                <input name="date" type="date" required />
+              </label>
+              <label>
+                Metode
+                <select name="method" required>
+                  <option>Delivery</option>
+                  <option>Pick-up</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Alamat (jika delivery)
+              <input
+                name="address"
+                type="text"
+                placeholder="Jalan, kecamatan, patokan (opsional kalau pick-up)"
+              />
+            </label>
+
+            <label>
+              Catatan (opsional)
+              <textarea
+                name="notes"
+                rows="3"
+                placeholder="Custom topping / kartu ucapan / less sugar, dll"
+              ></textarea>
+            </label>
+
+            <div class="actions">
+              <button class="btn btn--primary" type="submit">
+                Kirim ke WhatsApp
+              </button>
+              <button class="btn btn--ghost" type="reset">Reset</button>
+            </div>
+          </form>
+
+          <aside class="box">
+            <h3>Order cepat</h3>
+            <p>Pencet tombol ini kalau mau langsung chat tanpa isi form.</p>
+            <button id="quickChat" class="btn btn--ghost">Chat WhatsApp</button>
+
+            <div class="divider"></div>
+            <p class="small">Jam operasional admin D'Bites: 15.00 - 22.00</p>
+          </aside>
+        </div>
+
+        <footer class="footer">
+          <span>© <span id="year"></span> D'Bites</span>
+          <a href="#home" class="backtop">Ke atas</a>
+        </footer>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
